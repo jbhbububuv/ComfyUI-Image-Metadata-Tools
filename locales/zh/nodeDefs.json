@@ -1,0 +1,1618 @@
+{
+  "RecordImageMetadata": {
+    "display_name": "记录图片元数据",
+    "inputs": {
+      "image": {
+        "name": "图像"
+      },
+      "any_value": {
+        "name": "任意值"
+      },
+      "field_name": {
+        "name": "字段名"
+      },
+      "latent_path": {
+        "name": "潜空间路径"
+      },
+      "prompt": {
+        "name": "提示词"
+      },
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "图像"
+      },
+      "1": {
+        "name": "元数据(JSON)"
+      }
+    }
+  },
+  "ViewImageMetadata": {
+    "display_name": "查看图片元数据",
+    "inputs": {
+      "image": {
+        "name": "图片文件"
+      },
+      "format": {
+        "name": "输出格式"
+      },
+      "field_name": {
+        "name": "字段名"
+      },
+      "own_only": {
+        "name": "仅本包数据"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "元数据"
+      }
+    }
+  },
+  "SaveImageWebP": {
+    "display_name": "保存 WebP（有损·含元数据）",
+    "inputs": {
+      "images": {
+        "name": "图像"
+      },
+      "filename_prefix": {
+        "name": "文件名前缀"
+      },
+      "quality": {
+        "name": "质量"
+      },
+      "metadata": {
+        "name": "自定义元数据"
+      },
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "图像"
+      }
+    }
+  },
+  "SaveImageAVIF": {
+    "display_name": "保存 AVIF（有损·含元数据）",
+    "inputs": {
+      "images": {
+        "name": "图像"
+      },
+      "filename_prefix": {
+        "name": "文件名前缀"
+      },
+      "quality": {
+        "name": "质量"
+      },
+      "metadata": {
+        "name": "自定义元数据"
+      },
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "图像"
+      }
+    }
+  },
+  "SaveImagePNG": {
+    "display_name": "保存 PNG（输出路径）",
+    "inputs": {
+      "images": {
+        "name": "图像"
+      },
+      "filename_prefix": {
+        "name": "文件名前缀"
+      },
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "完整路径"
+      }
+    }
+  },
+  "SaveLatentFile": {
+    "display_name": "保存 Latent（输出路径）",
+    "inputs": {
+      "samples": {
+        "name": "潜空间样本"
+      },
+      "filename_prefix": {
+        "name": "文件名前缀"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "完整路径"
+      }
+    }
+  },
+  "SaveImageAndLatent": {
+    "display_name": "保存图片与 Latent（含元数据）",
+    "inputs": {
+      "images": {
+        "name": "图像"
+      },
+      "samples": {
+        "name": "潜空间样本"
+      },
+      "image_save_path": {
+        "name": "图片保存目录"
+      },
+      "latent_save_path": {
+        "name": "Latent保存目录"
+      },
+      "common_prefix": {
+        "name": "共同前缀"
+      },
+      "format": {
+        "name": "图片格式"
+      },
+      "quality": {
+        "name": "质量"
+      },
+      "prompt": {
+        "name": "提示词"
+      },
+      "metadata": {
+        "name": "自定义元数据"
+      },
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      },
+      "suffix": {
+        "name": "文件名后缀"
+      },
+      "negative_prompt": {
+        "name": "负面提示词"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "图像"
+      },
+      "1": {
+        "name": "Latent 路径"
+      },
+      "2": {
+        "name": "图片路径"
+      },
+      "3": {
+        "name": "透传提示词"
+      }
+    }
+  },
+  "SaveImageAndLatentDual": {
+    "display_name": "保存图片与 Latent（二采·含元数据）",
+    "inputs": {
+      "image_save_path": {
+        "name": "图片保存目录"
+      },
+      "latent_save_path": {
+        "name": "Latent保存目录"
+      },
+      "common_prefix": {
+        "name": "共同前缀"
+      },
+      "format": {
+        "name": "图片格式"
+      },
+      "quality": {
+        "name": "质量"
+      },
+      "images_pass1": {
+        "name": "一采 图像"
+      },
+      "samples_pass1": {
+        "name": "一采 Latent"
+      },
+      "images_pass2": {
+        "name": "二采 图像"
+      },
+      "samples_pass2": {
+        "name": "二采 Latent"
+      },
+      "prompt": {
+        "name": "一采提示词"
+      },
+      "metadata": {
+        "name": "自定义元数据"
+      },
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      },
+      "prompt_pass2": {
+        "name": "二采提示词"
+      },
+      "suffix": {
+        "name": "文件名后缀"
+      },
+      "negative_prompt": {
+        "name": "负面提示词"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "一采 图像"
+      },
+      "1": {
+        "name": "二采 图像"
+      },
+      "2": {
+        "name": "一采 Latent 路径"
+      },
+      "3": {
+        "name": "二采 Latent 路径"
+      },
+      "4": {
+        "name": "一采 图片路径"
+      },
+      "5": {
+        "name": "二采 图片路径"
+      },
+      "6": {
+        "name": "透传提示词"
+      }
+    }
+  },
+  "RecordMetadataFields": {
+    "display_name": "记录多字段元数据（可增删参数）",
+    "inputs": {
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "元数据(JSON)"
+      }
+    }
+  },
+  "ConvertImageToWorkflow": {
+    "display_name": "图片转工作流",
+    "inputs": {
+      "image": {
+        "name": "图片文件"
+      },
+      "filename_prefix": {
+        "name": "文件名前缀"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "工作流"
+      },
+      "1": {
+        "name": "API 工作流"
+      }
+    }
+  },
+  "PreviewTextPassthrough": {
+    "display_name": "预览文本（透传）",
+    "inputs": {
+      "passthrough": {
+        "name": "透传文本"
+      },
+      "preview": {
+        "name": "预览文本"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "透传文本"
+      }
+    }
+  },
+  "RandomPromptPicker": {
+    "display_name": "随机取词（提示词抽样）",
+    "inputs": {
+      "text": {
+        "name": "提示词"
+      },
+      "symbol": {
+        "name": "分隔符"
+      },
+      "min_count": {
+        "name": "最少抽取"
+      },
+      "max_count": {
+        "name": "最多抽取"
+      },
+      "seed": {
+        "name": "随机种子"
+      },
+      "unique": {
+        "name": "去重"
+      },
+      "trim": {
+        "name": "去空白"
+      },
+      "join_symbol": {
+        "name": "拼接符"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "抽取结果"
+      },
+      "1": {
+        "name": "抽取数量"
+      }
+    }
+  },
+  "RecordAnyToMetadata": {
+    "display_name": "（旧）记录图片元数据",
+    "inputs": {
+      "image": {
+        "name": "图像"
+      },
+      "any_value": {
+        "name": "任意值"
+      },
+      "field_name": {
+        "name": "字段名"
+      },
+      "latent_path": {
+        "name": "潜空间路径"
+      },
+      "prompt": {
+        "name": "提示词"
+      },
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "图像"
+      },
+      "1": {
+        "name": "元数据(JSON)"
+      }
+    }
+  },
+  "ImageMetadataViewer": {
+    "display_name": "（旧）查看图片元数据",
+    "inputs": {
+      "image": {
+        "name": "图片文件"
+      },
+      "format": {
+        "name": "输出格式"
+      },
+      "field_name": {
+        "name": "字段名"
+      },
+      "own_only": {
+        "name": "仅本包数据"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "元数据"
+      }
+    }
+  },
+  "SaveWebP_Lossy": {
+    "display_name": "（旧）保存 WebP（有损·含元数据）",
+    "inputs": {
+      "images": {
+        "name": "图像"
+      },
+      "filename_prefix": {
+        "name": "文件名前缀"
+      },
+      "quality": {
+        "name": "质量"
+      },
+      "metadata": {
+        "name": "自定义元数据"
+      },
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "图像"
+      }
+    }
+  },
+  "SavePNGWithPath": {
+    "display_name": "（旧）保存 PNG（输出路径）",
+    "inputs": {
+      "images": {
+        "name": "图像"
+      },
+      "filename_prefix": {
+        "name": "文件名前缀"
+      },
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "完整路径"
+      }
+    }
+  },
+  "SaveLatentWithPath": {
+    "display_name": "（旧）保存 Latent（输出路径）",
+    "inputs": {
+      "samples": {
+        "name": "潜空间样本"
+      },
+      "filename_prefix": {
+        "name": "文件名前缀"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "完整路径"
+      }
+    }
+  },
+  "ImageToWorkflow": {
+    "display_name": "（旧）图片转工作流",
+    "inputs": {
+      "image": {
+        "name": "图片文件"
+      },
+      "filename_prefix": {
+        "name": "文件名前缀"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "工作流"
+      },
+      "1": {
+        "name": "API 工作流"
+      }
+    }
+  },
+  "RecordImageMetadata@tools": {
+    "display_name": "记录图片元数据",
+    "inputs": {
+      "image": {
+        "name": "图像"
+      },
+      "any_value": {
+        "name": "任意值"
+      },
+      "field_name": {
+        "name": "字段名"
+      },
+      "latent_path": {
+        "name": "潜空间路径"
+      },
+      "prompt": {
+        "name": "提示词"
+      },
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "图像"
+      },
+      "1": {
+        "name": "元数据(JSON)"
+      }
+    }
+  },
+  "ViewImageMetadata@tools": {
+    "display_name": "查看图片元数据",
+    "inputs": {
+      "image": {
+        "name": "图片文件"
+      },
+      "format": {
+        "name": "输出格式"
+      },
+      "field_name": {
+        "name": "字段名"
+      },
+      "own_only": {
+        "name": "仅本包数据"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "元数据"
+      }
+    }
+  },
+  "SaveImageWebP@tools": {
+    "display_name": "保存 WebP（有损·含元数据）",
+    "inputs": {
+      "images": {
+        "name": "图像"
+      },
+      "filename_prefix": {
+        "name": "文件名前缀"
+      },
+      "quality": {
+        "name": "质量"
+      },
+      "metadata": {
+        "name": "自定义元数据"
+      },
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "图像"
+      }
+    }
+  },
+  "SaveImageAVIF@tools": {
+    "display_name": "保存 AVIF（有损·含元数据）",
+    "inputs": {
+      "images": {
+        "name": "图像"
+      },
+      "filename_prefix": {
+        "name": "文件名前缀"
+      },
+      "quality": {
+        "name": "质量"
+      },
+      "metadata": {
+        "name": "自定义元数据"
+      },
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "图像"
+      }
+    }
+  },
+  "SaveImagePNG@tools": {
+    "display_name": "保存 PNG（输出路径）",
+    "inputs": {
+      "images": {
+        "name": "图像"
+      },
+      "filename_prefix": {
+        "name": "文件名前缀"
+      },
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "完整路径"
+      }
+    }
+  },
+  "SaveLatentFile@tools": {
+    "display_name": "保存 Latent（输出路径）",
+    "inputs": {
+      "samples": {
+        "name": "潜空间样本"
+      },
+      "filename_prefix": {
+        "name": "文件名前缀"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "完整路径"
+      }
+    }
+  },
+  "SaveImageAndLatent@tools": {
+    "display_name": "保存图片与 Latent（含元数据）",
+    "inputs": {
+      "images": {
+        "name": "图像"
+      },
+      "samples": {
+        "name": "潜空间样本"
+      },
+      "image_save_path": {
+        "name": "图片保存目录"
+      },
+      "latent_save_path": {
+        "name": "Latent保存目录"
+      },
+      "common_prefix": {
+        "name": "共同前缀"
+      },
+      "format": {
+        "name": "图片格式"
+      },
+      "quality": {
+        "name": "质量"
+      },
+      "prompt": {
+        "name": "提示词"
+      },
+      "metadata": {
+        "name": "自定义元数据"
+      },
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      },
+      "suffix": {
+        "name": "文件名后缀"
+      },
+      "negative_prompt": {
+        "name": "负面提示词"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "图像"
+      },
+      "1": {
+        "name": "Latent 路径"
+      },
+      "2": {
+        "name": "图片路径"
+      },
+      "3": {
+        "name": "透传提示词"
+      }
+    }
+  },
+  "SaveImageAndLatentDual@tools": {
+    "display_name": "保存图片与 Latent（二采·含元数据）",
+    "inputs": {
+      "image_save_path": {
+        "name": "图片保存目录"
+      },
+      "latent_save_path": {
+        "name": "Latent保存目录"
+      },
+      "common_prefix": {
+        "name": "共同前缀"
+      },
+      "format": {
+        "name": "图片格式"
+      },
+      "quality": {
+        "name": "质量"
+      },
+      "images_pass1": {
+        "name": "一采 图像"
+      },
+      "samples_pass1": {
+        "name": "一采 Latent"
+      },
+      "images_pass2": {
+        "name": "二采 图像"
+      },
+      "samples_pass2": {
+        "name": "二采 Latent"
+      },
+      "prompt": {
+        "name": "一采提示词"
+      },
+      "metadata": {
+        "name": "自定义元数据"
+      },
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      },
+      "prompt_pass2": {
+        "name": "二采提示词"
+      },
+      "suffix": {
+        "name": "文件名后缀"
+      },
+      "negative_prompt": {
+        "name": "负面提示词"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "一采 图像"
+      },
+      "1": {
+        "name": "二采 图像"
+      },
+      "2": {
+        "name": "一采 Latent 路径"
+      },
+      "3": {
+        "name": "二采 Latent 路径"
+      },
+      "4": {
+        "name": "一采 图片路径"
+      },
+      "5": {
+        "name": "二采 图片路径"
+      },
+      "6": {
+        "name": "透传提示词"
+      }
+    }
+  },
+  "ConvertImageToWorkflow@tools": {
+    "display_name": "图片转工作流",
+    "inputs": {
+      "image": {
+        "name": "图片文件"
+      },
+      "filename_prefix": {
+        "name": "文件名前缀"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "工作流"
+      },
+      "1": {
+        "name": "API 工作流"
+      }
+    }
+  },
+  "PreviewTextPassthrough@tools": {
+    "display_name": "预览文本（透传）",
+    "inputs": {
+      "passthrough": {
+        "name": "透传文本"
+      },
+      "preview": {
+        "name": "预览文本"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "透传文本"
+      }
+    }
+  },
+  "RandomPromptPicker@tools": {
+    "display_name": "随机取词（提示词抽样）",
+    "inputs": {
+      "text": {
+        "name": "提示词"
+      },
+      "symbol": {
+        "name": "分隔符"
+      },
+      "min_count": {
+        "name": "最少抽取"
+      },
+      "max_count": {
+        "name": "最多抽取"
+      },
+      "seed": {
+        "name": "随机种子"
+      },
+      "unique": {
+        "name": "去重"
+      },
+      "trim": {
+        "name": "去空白"
+      },
+      "join_symbol": {
+        "name": "拼接符"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "抽取结果"
+      },
+      "1": {
+        "name": "抽取数量"
+      }
+    }
+  },
+  "LazySwitchMulti": {
+    "display_name": "多路懒开关",
+    "inputs": {
+      "input_1_1": {
+        "name": "组 1 · 路 1"
+      },
+      "input_1_2": {
+        "name": "组 1 · 路 2"
+      },
+      "input_2_1": {
+        "name": "组 2 · 路 1"
+      },
+      "input_2_2": {
+        "name": "组 2 · 路 2"
+      },
+      "input_3_1": {
+        "name": "组 3 · 路 1"
+      },
+      "input_3_2": {
+        "name": "组 3 · 路 2"
+      },
+      "input_4_1": {
+        "name": "组 4 · 路 1"
+      },
+      "input_4_2": {
+        "name": "组 4 · 路 2"
+      },
+      "input_5_1": {
+        "name": "组 5 · 路 1"
+      },
+      "input_5_2": {
+        "name": "组 5 · 路 2"
+      },
+      "input_6_1": {
+        "name": "组 6 · 路 1"
+      },
+      "input_6_2": {
+        "name": "组 6 · 路 2"
+      },
+      "input_7_1": {
+        "name": "组 7 · 路 1"
+      },
+      "input_7_2": {
+        "name": "组 7 · 路 2"
+      },
+      "input_8_1": {
+        "name": "组 8 · 路 1"
+      },
+      "input_8_2": {
+        "name": "组 8 · 路 2"
+      },
+      "groups": {
+        "name": "组数"
+      },
+      "switch": {
+        "name": "共用开关"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "输出 1"
+      },
+      "1": {
+        "name": "输出 2"
+      },
+      "2": {
+        "name": "输出 3"
+      },
+      "3": {
+        "name": "输出 4"
+      },
+      "4": {
+        "name": "输出 5"
+      },
+      "5": {
+        "name": "输出 6"
+      },
+      "6": {
+        "name": "输出 7"
+      },
+      "7": {
+        "name": "输出 8"
+      }
+    }
+  },
+  "LazySwitchMulti@tools": {
+    "display_name": "多路懒开关",
+    "inputs": {
+      "input_1_1": {
+        "name": "组 1 · 路 1"
+      },
+      "input_1_2": {
+        "name": "组 1 · 路 2"
+      },
+      "input_2_1": {
+        "name": "组 2 · 路 1"
+      },
+      "input_2_2": {
+        "name": "组 2 · 路 2"
+      },
+      "input_3_1": {
+        "name": "组 3 · 路 1"
+      },
+      "input_3_2": {
+        "name": "组 3 · 路 2"
+      },
+      "input_4_1": {
+        "name": "组 4 · 路 1"
+      },
+      "input_4_2": {
+        "name": "组 4 · 路 2"
+      },
+      "input_5_1": {
+        "name": "组 5 · 路 1"
+      },
+      "input_5_2": {
+        "name": "组 5 · 路 2"
+      },
+      "input_6_1": {
+        "name": "组 6 · 路 1"
+      },
+      "input_6_2": {
+        "name": "组 6 · 路 2"
+      },
+      "input_7_1": {
+        "name": "组 7 · 路 1"
+      },
+      "input_7_2": {
+        "name": "组 7 · 路 2"
+      },
+      "input_8_1": {
+        "name": "组 8 · 路 1"
+      },
+      "input_8_2": {
+        "name": "组 8 · 路 2"
+      },
+      "groups": {
+        "name": "组数"
+      },
+      "switch": {
+        "name": "共用开关"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "输出 1"
+      },
+      "1": {
+        "name": "输出 2"
+      },
+      "2": {
+        "name": "输出 3"
+      },
+      "3": {
+        "name": "输出 4"
+      },
+      "4": {
+        "name": "输出 5"
+      },
+      "5": {
+        "name": "输出 6"
+      },
+      "6": {
+        "name": "输出 7"
+      },
+      "7": {
+        "name": "输出 8"
+      }
+    }
+  },
+  "RecordMetadataFields@tools": {
+    "display_name": "记录多字段元数据（可增删参数）",
+    "inputs": {
+      "field_schema": {
+        "name": "动态参数清单"
+      },
+      "value_1": {
+        "name": "参数值 1"
+      },
+      "value_2": {
+        "name": "参数值 2"
+      },
+      "value_3": {
+        "name": "参数值 3"
+      },
+      "value_4": {
+        "name": "参数值 4"
+      },
+      "value_5": {
+        "name": "参数值 5"
+      },
+      "value_6": {
+        "name": "参数值 6"
+      },
+      "value_7": {
+        "name": "参数值 7"
+      },
+      "value_8": {
+        "name": "参数值 8"
+      },
+      "value_9": {
+        "name": "参数值 9"
+      },
+      "value_10": {
+        "name": "参数值 10"
+      },
+      "value_11": {
+        "name": "参数值 11"
+      },
+      "value_12": {
+        "name": "参数值 12"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "元数据(JSON)"
+      }
+    }
+  }
+}

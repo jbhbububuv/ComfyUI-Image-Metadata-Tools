@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.log
+node_modules/
+.pytest_cache/
+*.egg-info/

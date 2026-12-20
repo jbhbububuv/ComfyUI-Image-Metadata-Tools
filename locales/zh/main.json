@@ -1,0 +1,11 @@
+{
+  "nodeCategories": {
+    "metadata": "元数据",
+    "save": "保存",
+    "preview": "预览",
+    "random": "随机",
+    "metadata_tools": "元数据工具",
+    "utils": "工具",
+    "switch": "开关"
+  }
+}
